@@ -11,4 +11,5 @@ path = "src/lib.rs"
 name = "cli"
 path = "src/main.rs"
 
-[dependencies]
+[dev-dependencies]
+dotenvy = "0.15"
